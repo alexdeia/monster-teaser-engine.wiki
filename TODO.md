@@ -1,5 +1,3 @@
-# TODO
-
 ## High
 * work on PHP 7 & above (current PHP 5.3)
 * const VERSION
