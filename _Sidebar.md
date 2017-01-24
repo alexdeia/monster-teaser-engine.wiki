@@ -1,0 +1,1 @@
+Подробности по настройке движка смотрите в [документации](https://github.com/alexdeia/monster-teaser-engine/wiki/Docs)
