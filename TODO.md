@@ -7,6 +7,7 @@
 
 ## Medium
 * new bootstrap adaptive templates (in progress)
+* new payout
 * rubles
 
 ## Low
