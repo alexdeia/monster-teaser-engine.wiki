@@ -9,6 +9,7 @@
 * new bootstrap adaptive templates (in progress)
 * new payout
 * rubles
+* installer
 
 ## Low
 * legacy codestyle
