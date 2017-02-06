@@ -9,6 +9,7 @@
 * new bootstrap adaptive templates (in progress)
 * new payout
 * rubles
+* ticket system
 * installer
 
 ## Low
